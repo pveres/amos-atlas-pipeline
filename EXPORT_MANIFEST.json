@@ -1,0 +1,157 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 208,
+    "sha256": "9a3b840074bf1361954a8aecdc896d7a97a3aa19b2be920bd5465e720bc16f30"
+  },
+  {
+    "path": "CITATION.bib",
+    "bytes": 446,
+    "sha256": "685b01e2842a20c58a1c9db03315184a3e537cb5a4200df41025eda3f3bf6176"
+  },
+  {
+    "path": "README.md",
+    "bytes": 3104,
+    "sha256": "66a33f18dffc7d3f5eab33cc950866883c105ff7d37fc614617ff4336b2cd827"
+  },
+  {
+    "path": "data/AMOS_ATLAS_HK_matches.csv",
+    "bytes": 16974,
+    "sha256": "b0f3396e1a267c1349b5c3568fe7bbcb41f31b7c643f2a3b35bf278cc30463ec"
+  },
+  {
+    "path": "docs/PUBLIC_RELEASE.md",
+    "bytes": 1339,
+    "sha256": "26b53b4e781fad99ce86940ff106bb4a222a0ddf11c3ad3630dca1461615ce2b"
+  },
+  {
+    "path": "docs/SCRIPTS.md",
+    "bytes": 5845,
+    "sha256": "92f4fae5a6aa53ad219d26a7f6498450cfc4ee52f899da70257ea167a1c399b2"
+  },
+  {
+    "path": "docs/STATION_SELECTION.md",
+    "bytes": 2114,
+    "sha256": "2ece2709a867be836e436a75448d4071f9d880644b3c82ec5b880b02f74184e6"
+  },
+  {
+    "path": "docs/TRAIL_WIDTHS.md",
+    "bytes": 12001,
+    "sha256": "c70dbbdb2529d75d893ca89b4680c329f546b5d24f5145dc8094d46e315c4f23"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 52,
+    "sha256": "dde3f06a7b0818acf123d3780585b757d7d661087c13bdcc1db094038fe466d5"
+  },
+  {
+    "path": "src/automatic_trail.py",
+    "bytes": 19288,
+    "sha256": "7ac86d058b18aa531b4240d32d0dfbdc073f60fcf054dae41e1a0b5023a7c30f"
+  },
+  {
+    "path": "src/endpoint_diagnostics.py",
+    "bytes": 14072,
+    "sha256": "518d32fea3660d55b3676c7674770137d62f24a9ee2294328753cd59cdc9e24f"
+  },
+  {
+    "path": "src/export_amos_gcr_ufo_xml_compatible.py",
+    "bytes": 12481,
+    "sha256": "38328368af8f7923f32c1d516391659ed151ebf40e4264a3a35cb847d1863581"
+  },
+  {
+    "path": "src/fit_meteor_great_circle.py",
+    "bytes": 4687,
+    "sha256": "77cfb5aebce5d03e9d9d3a1cf3d9cbadf63665e4b98589ea21a008720c3491ad"
+  },
+  {
+    "path": "src/measure_meteor_widths.py",
+    "bytes": 27696,
+    "sha256": "d36f67239fa0df2ce172cdb6527c534c3f677d86a34929cf137f89e6f57fa1a1"
+  },
+  {
+    "path": "src/meteor_angular_velocity.py",
+    "bytes": 3913,
+    "sha256": "14449ff3ab706c83fca1aee8b1087be3f75f32c87a3d75dba820f22689198f32"
+  },
+  {
+    "path": "src/meteor_parallax.py",
+    "bytes": 14120,
+    "sha256": "c947fdde9ba2440e63347313c7b3cd40eda8df3eee866d6546442016c0224128"
+  },
+  {
+    "path": "src/meteor_photometry.py",
+    "bytes": 15004,
+    "sha256": "ebcc9717ff36789eca540fbf3bdcea56933c91412165eb4a4f0c400a5a9e264f"
+  },
+  {
+    "path": "src/meteor_trail_astrometry_adaptive.py",
+    "bytes": 75538,
+    "sha256": "11be548c79ed26c6fb858ef672ca257b8f75dc4a4136af997fb73994ba4c5e39"
+  },
+  {
+    "path": "src/photometric_bands.py",
+    "bytes": 1061,
+    "sha256": "f1c9ba9cc9045b3ba2a0fa403a070b26b7c71feec847f9e030ab955aeb7c41ce"
+  },
+  {
+    "path": "src/prepare_amos_atlas_parallax_station.py",
+    "bytes": 7716,
+    "sha256": "5e8eb6babfc120318b2fc2cee05bbac95542496249cb75d210a3d1a8a2dce557"
+  },
+  {
+    "path": "src/select_amos_station.py",
+    "bytes": 7542,
+    "sha256": "6321f2c248f70dc0939f9793c809b06a73199b69d84f3df466d8474145b29ab0"
+  },
+  {
+    "path": "tests/test_automatic_trail.py",
+    "bytes": 2629,
+    "sha256": "023e1c0bf2ad80ef309f32fcaffbfe9ec4564c746510f7e35ab505fd2e390c8a"
+  },
+  {
+    "path": "tests/test_endpoint_diagnostics.py",
+    "bytes": 2786,
+    "sha256": "5afce1b40fccde66ec0c7fcd4f516025c138deaeaec71c3c6346ccfee1f92a59"
+  },
+  {
+    "path": "tests/test_geometry_and_comparison.py",
+    "bytes": 7202,
+    "sha256": "092b7fcd81424ca1299b7f4f291b04fb74c2be885727672c47bb3bb6b5e631b7"
+  },
+  {
+    "path": "tests/test_meteor_photometry.py",
+    "bytes": 1855,
+    "sha256": "d9ebc20de37dd398811f221b54728f78881ccaf067612639d7b0639d2570aafb"
+  },
+  {
+    "path": "tests/test_meteor_widths.py",
+    "bytes": 5708,
+    "sha256": "b8ecd0c6835cc8c1c439557b6273d09ae6117606bb5262107515ca79901c22b0"
+  },
+  {
+    "path": "tests/test_station_selection.py",
+    "bytes": 2309,
+    "sha256": "420c719a2d73a34c1526768d4dbc5aa8cce3ce6e39aefb56cfaac1bf4fd1501d"
+  },
+  {
+    "path": "tests/test_ufo_export.py",
+    "bytes": 3637,
+    "sha256": "058748bb331f87f5e8b90233b823d28322f2153e355352b3dfcdc4abd440508a"
+  },
+  {
+    "path": "visualization/overlay_atlas_meteor.py",
+    "bytes": 4525,
+    "sha256": "bc24d4a628e1f3749a22e0ddaa32c20346476424ca9e0562556b09fa2d9e6017"
+  },
+  {
+    "path": "visualization/overlay_atlas_with_amos_xml.py",
+    "bytes": 16685,
+    "sha256": "df58361fc7053a68e3202a4a843a2b93cde27701ff821f667b2cbcd668639c35"
+  },
+  {
+    "path": "visualization/plot_amos_gcr_parallax_station.py",
+    "bytes": 6737,
+    "sha256": "1224aede20c0aaa55d88edb9f0c4bf7962f3e53b7da35d854dac270edc52a42b"
+  }
+]
